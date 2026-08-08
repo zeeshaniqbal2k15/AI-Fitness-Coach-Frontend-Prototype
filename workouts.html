@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Workout Plans</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+          href="css/workouts.css">
+
+</head>
+
+<body>
+
+<div class="container py-5">
+
+    <h2 class="text-center mb-4">
+        Choose Workout Plan
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="workout-card">
+
+                <h3>Beginner</h3>
+
+                <p>
+                    Walking, stretching and basic exercises.
+                </p>
+
+                <button class="btn btn-primary"
+                        onclick="selectWorkout('Beginner')">
+                    Select
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="workout-card">
+
+                <h3>Intermediate</h3>
+
+                <p>
+                    Strength training and moderate cardio.
+                </p>
+
+                <button class="btn btn-success"
+                        onclick="selectWorkout('Intermediate')">
+                    Select
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="workout-card">
+
+                <h3>Advanced</h3>
+
+                <p>
+                    Intense strength training and cardio.
+                </p>
+
+                <button class="btn btn-danger"
+                        onclick="selectWorkout('Advanced')">
+                    Select
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="result" class="mt-4"></div>
+
+</div>
+
+<script src="js/workouts.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Daily Tracking</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+          href="css/tracking.css">
+
+</head>
+
+<body>
+
+<div class="container py-5">
+
+    <h2 class="text-center mb-5">
+        Daily Tracking
+    </h2>
+
+    <div class="row g-4">
+
+        <!-- Water -->
+
+        <div class="col-md-4">
+
+            <div class="tracking-card">
+
+                <h3>💧 Water</h3>
+
+                <h2 id="waterCount">0</h2>
+
+                <p>Glasses</p>
+
+                <button class="btn btn-primary"
+                        onclick="addWater()">
+                    + Add Glass
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Meals -->
+
+        <div class="col-md-4">
+
+            <div class="tracking-card">
+
+                <h3>🍽 Meals</h3>
+
+                <input type="number"
+                       id="mealCalories"
+                       class="form-control mb-3"
+                       placeholder="Calories">
+
+                <button class="btn btn-success"
+                        onclick="addMeal()">
+                    Add Meal
+                </button>
+
+                <p class="mt-3">
+                    Total:
+                    <strong id="mealTotal">0</strong>
+                    calories
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Workout -->
+
+        <div class="col-md-4">
+
+            <div class="tracking-card">
+
+                <h3>🏋 Workout</h3>
+
+                <input type="number"
+                       id="workoutMinutes"
+                       class="form-control mb-3"
+                       placeholder="Minutes">
+
+                <button class="btn btn-danger"
+                        onclick="addWorkout()">
+                    Add Workout
+                </button>
+
+                <p class="mt-3">
+                    Total:
+                    <strong id="workoutTotal">0</strong>
+                    minutes
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/tracking.js"></script>
+
+</body>
+</html>

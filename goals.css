@@ -1,0 +1,10 @@
+body {
+    background: #f5f7fa;
+}
+
+.goal-btn {
+    width: 100%;
+    padding: 25px;
+    font-size: 18px;
+    border-radius: 12px;
+}

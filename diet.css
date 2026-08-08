@@ -1,0 +1,14 @@
+body {
+    background: #f5f7fa;
+}
+
+.meal-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.meal-card h3 {
+    color: #198754;
+}

@@ -1,0 +1,17 @@
+body {
+    background: #f5f7fa;
+}
+
+.feature-btn {
+    display: block;
+    width: 100%;
+    padding: 25px;
+    border-radius: 12px;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.feature-btn:hover {
+    transform: translateY(-3px);
+    transition: 0.2s;
+}

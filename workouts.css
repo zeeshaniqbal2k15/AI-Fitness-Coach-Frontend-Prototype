@@ -1,0 +1,16 @@
+body {
+    background: #f5f7fa;
+}
+
+.workout-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.workout-card button {
+    width: 100%;
+}
